@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Poppins", sans-serif;
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    background-color: #b18457;
+    width: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ff0157;       /* Normal color */
+    border-radius: 10px;       /* Rounded edges */
+    transition: background 0.5s; /* Smooth color change */
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #fff;       /* Hover par color change */
+}
+
+body {
+    background : #c5c2c28e;
+}
+
+/* Banner Section Start */
+.banner {
+    width: 100%;
+    height: 100vh;
+    background: url("../images/hero.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+header {
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: white;
+    font-size: 2em;    /* 16px = 1em */
+    font-weight: 600;
+}
+
+header .logo span {
+    color: #d70f64;
+}
+
+header ul {
+    display: flex;
+}
+
+header ul li {
+    margin-left: 40px;
+}
+
+header ul li a {
+    color: #fff;
+    padding: 6px 8px;
+    transition-duration: 0.4s;
+} 
+
+header ul li a:hover {
+    background: rgb(245, 245, 245, 0.3);    
+    border-radius: 10px;
+    color: yellow;
+}
+
+.banner .banner_content {
+    width: 60%;
+    text-align: center;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    margin-top: 10%;
+}
+
+.banner .banner_content h2 {
+    color: #fff;
+    font-size: 3em;
+}
+
+.banner .banner_content p {
+    color: #fff;
+}
+
+.banner .banner_content .bannerbtn{
+    display: inline-block;
+    color: #fff;
+    background-color: #ff0157;
+    border-radius: 10px;
+    text-transform: uppercase;
+    padding: 8px 15px;
+    font-size: 14px;
+    margin-top: 20px;
+    letter-spacing: 2px;
+    transition-duration: 0.4s;
+}
+
+.banner .banner_content .bannerbtn:hover {
+    letter-spacing: 4px;
+    padding: 10px 15px;
+}
+
+/* Banner Section End */
+
+
+/* About Section start */
+
+.about {
+    width: 100%;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about .about_content {
+    width: 50%;
+}
+
+.about .about_content h2 {
+    font-size: 1.7em;
+    font-weight: 500;
+}
+
+.about .about_content h2 span {
+    color: #ff0101;
+    font-size: 2em;
+}
+
+.about .about_img {
+    width: 50%;
+    height: 370px;
+}
+
+.about .about_img img {
+    width: 100%;
+    height: 100%;
+   
+}
+
+/* About Section End */
+
+
+/* Menu Section Start */
+
+.menu {
+    width: 100%;
+    padding: 80px;
+    text-align: center;
+}
+
+.menu .menu_title {
+    text-align: center;
+}
+
+.menu .menu_title h2 {
+    font-size: 1.7em;
+    font-weight: 500;
+}
+
+.menu .menu_title h2 span {
+    color: #ff0101;
+    font-size: 2em;
+}
+
+.menu .menu_content {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center; 
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.menu .menu_content .menu_card {
+    width: 280px;
+    height: 290px;
+    padding: 10px;
+    background-color: #fff;
+    margin-bottom: 20px;
+}
+
+.menu .menu_content .menu_card img {
+    width: 100%;
+    height: 90%;
+}
+
+.menu .menu_content .menu_card h2 {
+    font-size: 1em;
+    font-weight: 400;
+}
+
+.menu .menu_btn {
+    border: none;
+    background-color: #ff0157;
+    color: #fff;
+    border-radius: 10px;
+    padding: 8px 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-top: 20px;
+    letter-spacing: 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+}
+
+.menu .menu_btn:hover{
+    letter-spacing: 4px;
+    padding: 10px 15px;
+}
+
+/* Menu Section End */
+
+
+/* Shop Section Start */
+
+.shop {
+    width: 100%;
+    padding: 100px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.shop .main_head {
+    font-size: 1.7em;
+    font-weight: 500;
+    margin-bottom: 6%;
+}
+
+.shop  .main_head span {
+    color: #ff0101;
+    font-size: 2em;
+}
+
+.shop .shop_content {
+    width: 60%;
+    text-align: justify;
+}
+
+.shop .shop_content ul li {
+    list-style: disc;
+}
+
+/* Shop Section End */
+
+/* Testimonials Section Start */
+
+.testimonials {
+    width: 100%;
+    padding: 80px;
+    background: url("../images/testimonials.png");
+    background-size: cover;
+}
+
+.testimonials .testimonial_title {
+    text-align: center;
+}
+
+.testimonials .testimonial_title h2 {
+    font-size: 1.7em;
+    font-weight: 500;
+    color: #fff
+}
+
+.testimonials .testimonial_title h2 span {
+    color: #ff0101;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.testimonials .testimonial_title p {
+    color: #fff;
+}
+
+.testimonials .testimonial_content {
+    margin-top: 20px;
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.testimonials .testimonial_content .testimonial_card {
+    width: 300px;
+    padding: 10px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.testimonials .testimonial_content .testimonial_card .img_box {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.testimonials .testimonial_content .testimonial_card .img_box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.testimonials .testimonial_content .testimonial_card p {
+    margin-bottom: 10px;
+    font-size: 10px;
+    font-style: italic;
+}
+
+.testimonials .testimonial_content .testimonial_card h2 {
+    color: #ff0101;
+    font-size: 1.4em;
+}
+/* Testimonials Section End */
+
+
+/* Contact Us Section Start */
+
+.contact {
+    width: 100%;
+    margin-top: 0;
+    height: 100vh;
+    background: url("../images/contact_us.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.contact .contact_title {
+    text-align: center;
+}
+
+.contact .contact_title h2 {
+    font-size: 1.7em;
+    font-weight: 500;
+    color: #fff
+}
+
+.contact .contact_title h2 span {
+    color: #ff0101;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.contact .contact_title p {
+    color: #fff;
+}
+
+.my_form {
+    margin-top: 50px;
+    padding: 20px 35px;
+    box-shadow: 0 2px 5px #000;
+    width: 30%;
+}
+
+.my_form h2 {
+    font-size: 1.2em;
+    margin-bottom: 15px;
+}
+.my_form form input {
+    width: 100%;
+    border: 1px solid #00000036;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.my_form form textarea {
+    width: 100%;
+    border: 1px solid #00000036;
+    margin-bottom: 10px;
+    padding: 13px;
+    resize: none;
+    outline: none;
+}
+
+.my_form form input[type="submit"] {
+    width: 80px;
+    padding: 5px 10px;
+    border: none;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 500;
+    background-color: #ff0157;
+    border-radius: 5px;
+}
+
+.my_form form input[type="submit"]:hover {
+    letter-spacing: 4px;
+}
+
+/* Contact Us Section End */
+
+
+/* Footer Section Start */
+
+.copy_right {
+    border-top: 2px solid #000;
+    text-align: center;
+    background-color: #6b696987;
+    padding: 20px;
+}
+
+.copy_right h2 {
+    color: #ff0157;
+    font-size: 1em;
+    font-weight: 400;
+}
+
+.copy_right h2 span {
+    color: #000;
+    font-weight: 600;
+}
+
+/* Footer Section End */
